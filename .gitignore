@@ -1,0 +1,14 @@
+**/node_modules/
+**/.angular/
+**/dist/
+**/coverage/
+**/target/
+
+.env
+.env.*
+!.env.example
+
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
